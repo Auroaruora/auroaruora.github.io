@@ -1,0 +1,133 @@
+<!doctype html>
+<html lang="en" data-time="night">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Aurora Weng</title>
+<meta name="description" content="Aurora Weng builds interactive 3D worlds and the tools behind them. MS Computer Science at Brown, graduating May 2027.">
+<meta property="og:title" content="Aurora Weng">
+<meta property="og:description" content="Interactive 3D worlds and the tools behind them.">
+<meta property="og:image" content="https://auroaruora.github.io/img/share.jpg">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'><circle cx='16' cy='16' r='14' fill='%233f5a45'/><path d='M20 7a9 9 0 1 0 5 13A8 8 0 0 1 20 7z' fill='%23f3cf7a'/></svg>">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Atkinson+Hyperlegible:ital,wght@0,400;0,700;1,400&family=Grandstander:wght@500;700&display=swap">
+<script>
+// Set the theme before the page is drawn. A saved choice wins over the system.
+(() => {
+  let saved;
+  try { saved = localStorage.getItem('time'); } catch {}
+  const system = matchMedia('(prefers-color-scheme: dark)').matches ? 'night' : 'morning';
+  document.documentElement.dataset.time = saved || system;
+})();
+</script>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<nav class="bar" aria-label="Main">
+  <a href="#work">Projects</a>
+  <a href="#education">Education</a>
+  <a href="#contact">Contact</a>
+  <button id="time" aria-label="Switch to morning" title="Switch to morning">
+    <svg class="sun" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 8a4 4 0 1 0 0 8 4 4 0 0 0 0-8zM12 2.500v2M12 19.500v2M2.500 12h2M19.500 12h2M5.300 5.300l1.400 1.400M17.300 17.300l1.400 1.400M5.300 18.700l1.400-1.400M17.300 6.700l1.400-1.400" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+    <svg class="moon" viewBox="0 0 24 24" aria-hidden="true"><path d="M20 14.500A8.500 8.500 0 0 1 9.500 4 8.500 8.500 0 1 0 20 14.500z" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+  </button>
+</nav>
+
+<header class="hero">
+  <div>
+    <h1>Hi, I'm Aurora</h1>
+    <p class="lead">I build interactive 3D worlds and the tools behind them.</p>
+    <p>I started in math at Holy Cross and moved to computer science at Columbia, because graphics is where math turns into something you can see and walk around in. Now I'm finishing my master's at Brown, where I'm part of the Brown Visual Computing group.</p>
+    <p>I like taking a project all the way, from the first idea to the last bit of polish. I graduate in May 2027 and I'm looking for work in graphics, 3D tools and creative AI.</p>
+    <p class="icons">
+        <a href="mailto:zihui_weng@brown.edu" aria-label="Email" title="Email"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="2.5" y="5" width="19" height="14" rx="3.5" fill="none" stroke="currentColor" stroke-width="2"/><path d="M4 8l6.6 5a2.3 2.3 0 0 0 2.8 0L20 8" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
+        <a href="https://www.linkedin.com/in/auroraweng/" aria-label="LinkedIn" title="LinkedIn"><svg viewBox="-0.5 -0.5 25 25" aria-hidden="true"><circle cx="5.2" cy="5.2" r="2.3" fill="currentColor"/><path d="M5.2 10.4V20M11 20v-9.6M11 14.6c0-2.5 1.7-4.1 4-4.1s4 1.5 4 4.3V20" fill="none" stroke="currentColor" stroke-width="3.4" stroke-linecap="round"/></svg></a>
+        <a href="https://github.com/Auroaruora" aria-label="GitHub" title="GitHub"><svg viewBox="-3 -3 30 30" aria-hidden="true"><path fill="currentColor" d="M12 .297c-6.63 0-12 5.373-12 12 0 5.303 3.438 9.8 8.205 11.385.6.113.82-.258.82-.577 0-.285-.01-1.04-.015-2.04-3.338.724-4.042-1.61-4.042-1.61C4.422 18.07 3.633 17.7 3.633 17.7c-1.087-.744.084-.729.084-.729 1.205.084 1.838 1.236 1.838 1.236 1.07 1.835 2.809 1.305 3.495.998.108-.776.417-1.305.76-1.605-2.665-.3-5.466-1.332-5.466-5.93 0-1.31.465-2.38 1.235-3.22-.135-.303-.54-1.523.105-3.176 0 0 1.005-.322 3.3 1.23.96-.267 1.98-.399 3-.405 1.02.006 2.04.138 3 .405 2.28-1.552 3.285-1.23 3.285-1.23.645 1.653.24 2.873.12 3.176.765.84 1.23 1.91 1.23 3.22 0 4.61-2.805 5.625-5.475 5.92.42.36.81 1.096.81 2.22 0 1.606-.015 2.896-.015 3.286 0 .315.21.69.825.57C20.565 22.092 24 17.592 24 12.297c0-6.627-5.373-12-12-12"/></svg></a>
+      </p>
+  </div>
+  <div class="portrait"><img src="img/portrait.webp" alt="Aurora laughing on a stone wall, with mountains and a lake behind" width="960" height="1200"><img class="morning" src="img/portrait-morning.webp" alt="" width="960" height="1200"></div>
+</header>
+
+<main>
+  <section id="work" class="wrap">
+    <h2>Things I've made</h2>
+
+    <article class="feature">
+      <div class="media"><video id="hill" src="img/hill.mp4" poster="img/night-shift.webp" muted loop playsinline preload="none" aria-label="A painted windmill on a green hill as the light goes from dawn to dusk"></video></div>
+      <div>
+        <h3>Night Shift</h3>
+        <p>A small scene about working late. You sit at your desk after midnight, sip your coffee until the mug is empty, step into the village on your monitor and come back out to morning.</p>
+        <p>I built the C++ and OpenGL engine, the camera path through the screen and the shaders behind the hand-painted look. My teammate added shadows, normal mapping and fog.</p>
+        <p class="meta">Fall 2026. C++, OpenGL, GLSL, Blender. Team of two.</p>
+        <p class="links"><a href="https://github.com/Auroaruora/nightshift/releases/tag/v1.0.0"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 4v11M6.5 10l5.500 5.500L17.500 10M4.500 20h15" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg>Download</a> <a href="https://github.com/Auroaruora/nightshift"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8.500 5.500L3.500 12l5 6.500M15.500 5.500l5 6.500-5 6.500" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg>Code</a> <a href="https://www.youtube.com/watch?v=zPgt44rmHqQ&t=2007s"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6.500 4.500v15L19 12z" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg>Video</a></p>
+      </div>
+    </article>
+
+    <article class="feature">
+      <a class="media" href="https://youtu.be/QVbwcdaRV_w" aria-label="Watch Served! on YouTube"><img src="img/served.webp" alt="A checkered kitchen where two small chefs carry ingredients between counters" loading="lazy" width="1112" height="696"></a>
+      <div>
+        <h3>Served!</h3>
+        <p>A cooking game for up to four people on one couch, with Joy-Cons and a keyboard at the same time. Five levels, and the first one teaches you to play.</p>
+        <p>It runs on my own C++ engine, which I grew from a course renderer. I wrote the collision detection, physics, entity system and input.</p>
+        <p class="meta">Spring 2026. C++, OpenGL. Solo.</p>
+        <p class="links"><a href="https://youtu.be/QVbwcdaRV_w"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6.500 4.500v15L19 12z" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg>Video</a></p>
+      </div>
+    </article>
+
+    <article class="feature">
+      <div class="media cloud"><canvas id="chair" aria-label="A chair made of points that you can turn by dragging"></canvas></div>
+      <div>
+        <h3>3D Chair Generation</h3>
+        <p>Can sixteen numbers describe a chair? I made 2,000 chairs from code, turned each one into a cloud of points and trained a small network to rebuild them and invent new ones.</p>
+        <p>The project page lets you play with every step in the browser. The chair here is a tiny version, so give it a spin.</p>
+        <p class="meta">Summer 2026. Python, JavaScript, Three.js. Solo.</p>
+        <p class="links"><a href="https://auroaruora.github.io/3d-chair-generation/"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4.500 4.500l5.800 15 2.700-6.500 6.500-2.700z" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg>Try it</a> <a href="https://github.com/Auroaruora/3d-chair-generation"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8.500 5.500L3.500 12l5 6.500M15.500 5.500l5 6.500-5 6.500" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg>Code</a></p>
+      </div>
+    </article>
+
+    <article class="feature">
+      <a class="media" href="https://youtu.be/qA0pWTc5IsY" aria-label="Watch Herb Town on YouTube"><img src="img/herb-town.webp" alt="A pixel art witch standing next to a tall purple cabin" loading="lazy" width="1272" height="718"></a>
+      <div>
+        <h3>Herb Town</h3>
+        <p>A cozy pixel game where you dress up a character and collect herbs around a small town.</p>
+        <p>I built it on my own 2D engine in Java, with sprites, an inventory and a minimap.</p>
+        <p class="meta">Fall 2025. Java. Solo.</p>
+        <p class="links"><a href="https://youtu.be/qA0pWTc5IsY"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6.500 4.500v15L19 12z" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg>Video</a></p>
+      </div>
+    </article>
+
+    <h3 class="more">And a few more</h3>
+    <ul class="list">
+      <li id="math"><h4><a href="https://github.com/Auroaruora/Geometric-Interpretations-of-Mathematical-Concepts">Math you can move</a></h4><p>Interactive pages for eigenvectors, change of basis and vector fields, made for students at Holy Cross. This is where I found out I liked making math visible.</p><span>JavaScript, D3. 2022</span></li>
+      <li><h4><a href="https://gradient-quiz.duckdns.org">Gradient</a></h4><p>A math practice app that picks each question to match how you are doing, and explains the mistake when you miss one.</p><span>TypeScript, Next.js, Python. 2026</span></li>
+      <li><h4><a href="https://github.com/Auroaruora/Tangle">Tangle</a></h4><p>A robot that drives around laying string art. I wrote the software in a team of three.</p><span>Python, JavaScript. 2026</span></li>
+      <li><h4><a href="https://github.com/Auroaruora/InstaNutri">InstaNutri</a></h4><p>An iPhone app that estimates the nutrition in a meal from one photo. I led a team of five.</p><span>Swift, Firebase. 2024</span></li>
+    </ul>
+  </section>
+
+  <section id="education" class="wrap split">
+    <h2>Education</h2>
+    <ul class="plain">
+      <li><h3>Brown University</h3><p>M.S. in Computer Science</p><span>Graduating May 2027</span></li>
+      <li><h3>Columbia University</h3><p>B.S. in Computer Science, dual degree</p><span>2025</span></li>
+      <li><h3>College of the Holy Cross</h3><p>B.A. in Mathematics, dual degree</p><span>2025</span></li>
+    </ul>
+  </section>
+
+  <section id="contact" class="wrap split">
+    <h2>Contact</h2>
+    <div>
+      <p>I'm hoping to join a team working on graphics, 3D tools or creative AI after I graduate in May 2027. I'm always learning, and I'd love to connect with people who enjoy making these things too.</p>
+      <ul class="plain contact">
+        <li><h3>Email</h3><p>zihui_weng@brown.edu</p><button data-copy="zihui_weng@brown.edu" aria-label="Copy email address">Copy</button></li>
+        <li><h3>LinkedIn</h3><p><a href="https://www.linkedin.com/in/auroraweng/">linkedin.com/in/auroraweng</a></p><button data-copy="https://www.linkedin.com/in/auroraweng/" aria-label="Copy LinkedIn link">Copy</button></li>
+        <li><h3>GitHub</h3><p><a href="https://github.com/Auroaruora">github.com/Auroaruora</a></p><button data-copy="https://github.com/Auroaruora" aria-label="Copy GitHub link">Copy</button></li>
+      </ul>
+    </div>
+  </section>
+</main>
+
+<script src="main.js"></script>
+</body>
+</html>
